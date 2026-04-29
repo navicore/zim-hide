@@ -1,3 +1,8 @@
+<!-- ghmig:moved -->
+> **This repository has moved to [https://git.navicore.tech/navicore/zim-hide](https://git.navicore.tech/navicore/zim-hide).**
+>
+> The GitHub copy is archived and no longer maintained.
+
 [![CI](https://github.com/navicore/zim-hide/actions/workflows/ci.yml/badge.svg)](https://github.com/navicore/zim-hide/actions/workflows/ci.yml)
 [![zimhide](https://img.shields.io/crates/v/zimhide.svg?label=zimhide)](https://crates.io/crates/zimhide)
 
